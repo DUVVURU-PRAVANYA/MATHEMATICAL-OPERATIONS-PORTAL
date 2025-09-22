@@ -18,34 +18,6 @@
 <web-app>
 
     <!-- Define servlets that are included in the example application -->
-
-    <servlet>
-      <servlet-name>FirstServlet</servlet-name>
-      <servlet-class>clsprg1</servlet-class>
-    </servlet>
-    
-    <servlet-mapping>
-        <servlet-name>FirstServlet</servlet-name>
-        <url-pattern>/ServletProg1</url-pattern>
-    </servlet-mapping>
-     <servlet>
-      <servlet-name>FiveServlet</servlet-name>
-      <servlet-class>SProg5</servlet-class>
-    </servlet>
-    
-    <servlet-mapping>
-        <servlet-name>FiveServlet</servlet-name>
-        <url-pattern>/SP5</url-pattern>
-    </servlet-mapping>
-     <servlet>
-      <servlet-name>SixServlet</servlet-name>
-      <servlet-class>SProg6</servlet-class>
-    </servlet>
-    
-    <servlet-mapping>
-        <servlet-name>SixServlet</servlet-name>
-        <url-pattern>/SP6</url-pattern>
-    </servlet-mapping>
     <servlet>
       <servlet-name>FirstServlet</servlet-name>
       <servlet-class>n</servlet-class>
@@ -62,3 +34,4 @@
     </error-page>
 
 </web-app>
+
